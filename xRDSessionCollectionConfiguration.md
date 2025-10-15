@@ -27,7 +27,7 @@
 | **RDEasyPrintDriverEnabled** | Write | Boolean | Specifies whether to enable the Remote Desktop Easy Print driver. | |
 | **SecurityLayer** | Write | String | Specifies which security protocol to use. The acceptable values for this parameter are:  RDP, Negotiate, SSL.  The default value is Negotiate. | |
 | **TemporaryFoldersDeletedOnExit** | Write | Boolean | Specifies whether to delete temporary folders from the RD Session Host server for a disconnected session.  | |
-| **UserGroup** | Write | String | Specifies a domain group authorized to connect to the RD Session Host servers in a session collection.  | |
+| **UserGroup** | Write | StringArray[] | Specifies a domain group authorized to connect to the RD Session Host servers in a session collection.  | |
 
 ## Description
 

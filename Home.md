@@ -1,6 +1,6 @@
 # Welcome to the xRemoteDesktopSessionHost wiki
 
-<sup>*xRemoteDesktopSessionHost v3.0.0-preview0004*</sup>
+<sup>*xRemoteDesktopSessionHost v3.0.0-preview0005*</sup>
 
 Here you will find all the information you need to make use of the xRemoteDesktopSessionHost
 DSC resources in the latest release. This includes details of the resources
