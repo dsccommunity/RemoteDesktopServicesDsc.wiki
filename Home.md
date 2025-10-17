@@ -1,6 +1,6 @@
 # Welcome to the xRemoteDesktopSessionHost wiki
 
-<sup>*xRemoteDesktopSessionHost v3.0.0-preview0005*</sup>
+<sup>*xRemoteDesktopSessionHost v3.0.0-preview0006*</sup>
 
 Here you will find all the information you need to make use of the xRemoteDesktopSessionHost
 DSC resources in the latest release. This includes details of the resources
@@ -52,4 +52,4 @@ and Windows Server 2012 R2.
 
 ## Change log
 
-A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/xRemoteDesktopSessionHost/blob/master/CHANGELOG.md).
+A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/xRemoteDesktopSessionHost/blob/main/CHANGELOG.md).
