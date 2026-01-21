@@ -2,12 +2,12 @@
 
 ### Resources
 
-- [xRDCertificateConfiguration](xRDCertificateConfiguration)
-- [xRDConnectionBrokerHAMode](xRDConnectionBrokerHAMode)
-- [xRDGatewayConfiguration](xRDGatewayConfiguration)
-- [xRDLicenseConfiguration](xRDLicenseConfiguration)
-- [xRDRemoteApp](xRDRemoteApp)
-- [xRDServer](xRDServer)
-- [xRDSessionCollection](xRDSessionCollection)
-- [xRDSessionCollectionConfiguration](xRDSessionCollectionConfiguration)
-- [xRDSessionDeployment](xRDSessionDeployment)
+- [RDCertificateConfiguration](RDCertificateConfiguration)
+- [RDConnectionBrokerHAMode](RDConnectionBrokerHAMode)
+- [RDGatewayConfiguration](RDGatewayConfiguration)
+- [RDLicenseConfiguration](RDLicenseConfiguration)
+- [RDRemoteApp](RDRemoteApp)
+- [RDServer](RDServer)
+- [RDSessionCollection](RDSessionCollection)
+- [RDSessionCollectionConfiguration](RDSessionCollectionConfiguration)
+- [RDSessionDeployment](RDSessionDeployment)
