@@ -2,13 +2,22 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **ConnectionBroker** | Key | String | Specifies the FQDN of a server to host the RD Connection Broker role service. | |
-| **SessionHost** | Required | StringArray[] | Specifies the FQDNs of the servers to host the RD Session Host role service.  | |
-| **WebAccessServer** | Required | StringArray[] | Specifies the FQDN of a server to host the RD Web Access role service.  | |
+| **ConnectionBroker** | Key | System.String | Specifies the FQDN of a server to host the RD Connection Broker role service. | |
+| **SessionHost** | Required | System.String[] | Specifies the FQDNs of the servers to host the RD Session Host role service. | |
+| **WebAccessServer** | Write | System.String[] | Specifies the FQDN of a server to host the RD Web Access role service. | |
+| **Reasons** | Read | RDSReason[] | Returns the reason a property is not in desired state. | |
 
 ## Description
 
 This resource is used to configure the Remote Desktop Session Deployment.
+
+## Requirements
+
+- Target machine must be running Windows Server 2012 or later.
+
+## Known issues
+
+All issues are not listed here, see [all open issues](https://github.com/dsccommunity/RemoteDesktopServicesDsc/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+RDSessionDeployment).
 
 ## Examples
 
@@ -19,11 +28,12 @@ This example shows how to ensure a session deployment is created.
 ```powershell
 configuration Example
 {
-    Import-DscResource -ModuleName 'RemoteDesktopServicesDsc'
+    Import-DscResource -ModuleName RemoteDesktopServicesDsc
 
-    node localhost {
-
-        RDSessionDeployment RDSDeployment {
+    node localhost
+    {
+        RDSessionDeployment RDSDeployment
+        {
             SessionHost      = 'rdsessionhost.server.fqdn'
             ConnectionBroker = 'connectionbroker.server.fqdn'
             WebAccessServer  = 'webaccess.server.fqdn'
@@ -38,7 +48,7 @@ configuration Example
 ```powershell
 configuration RDSessionDeployment_Full
 {
-    import-dscresource -modulename RemoteDesktopServicesDsc
+    Import-DscResource -ModuleName RemoteDesktopServicesDsc
 
     node localhost
     {
@@ -51,6 +61,5 @@ configuration RDSessionDeployment_Full
     }
 }
 ```
-
 
 
