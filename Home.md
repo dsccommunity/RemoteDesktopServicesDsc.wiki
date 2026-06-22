@@ -1,6 +1,6 @@
 # Welcome to the RemoteDesktopServicesDsc wiki
 
-<sup>*RemoteDesktopServicesDsc v4.2.0-preview0002*</sup>
+<sup>*RemoteDesktopServicesDsc v4.2.0-preview0003*</sup>
 
 Here you will find all the information you need to make use of the RemoteDesktopServicesDsc
 DSC resources in the latest release. This includes details of the resources

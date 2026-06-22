@@ -2,15 +2,25 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **ClientAccessName** | Key | String | Specifies the FQDN of client access name. | |
-| **DatabaseConnectionString** | Required | String | Specifies the primary connection string to the database. | |
-| **ConnectionBroker** | Write | String | Specifies the FQDN of a server to host the RD Connection Broker role service. | |
-| **DatabaseFilePath** | Write | String | Specifies the database file path of SQL Server. | |
-| **DatabaseSecondaryConnectionString** | Write | String | Specifies the secondary connection string to the database. | |
+| **ClientAccessName** | Key | System.String | Specifies the Client Access Name for the RD Connection Broker HA deployment. | |
+| **DatabaseConnectionString** | Required | System.String | Specifies the primary database connection string for the RD Connection Broker HA deployment. | |
+| **ConnectionBroker** | Write | System.String | Specifies the FQDN of a server to host the RD Connection Broker role service. | |
+| **DatabaseFilePath** | Write | System.String | Specifies the file path for the RD Connection Broker HA database. | |
+| **DatabaseSecondaryConnectionString** | Write | System.String | Specifies the secondary database connection string for the RD Connection Broker HA deployment. | |
+| **ActiveManagementServer** | Read | System.String | Returns the FQDN of the server that is currently active for management tasks. | |
+| **Reasons** | Read | RDSReason[] | Returns the reason a property is not in desired state. | |
 
 ## Description
 
 This resource is used to configure the Remote Desktop Connection Broker HA.
+
+## Requirements
+
+- Target machine must be running Windows Server 2012 or later.
+
+## Known issues
+
+All issues are not listed here, see [all open issues](https://github.com/dsccommunity/RemoteDesktopServicesDsc/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+RDConnectionBrokerHAMode).
 
 ## Examples
 
@@ -33,6 +43,5 @@ configuration Example
     }
 }
 ```
-
 
 
